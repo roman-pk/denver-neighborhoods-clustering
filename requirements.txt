@@ -1,0 +1,9 @@
+folium
+geopy
+matplotlib
+numpy
+pandas
+requests
+scikit-learn
+seaborn
+jupyter
